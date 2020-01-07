@@ -1,2 +1,7 @@
-## 配重/减震类
-* [配重减震](https://github.com/hssqq/MyArcheryWiki/wiki/%E7%B2%BE%E5%87%86%E5%BC%93%E4%B8%9A%E8%B0%90%E6%B3%A2%E5%87%8F%E9%9C%87%E5%99%A8-Precise-Archery-Helix-Damper-System)
+## 弓把类risers
+## 推把类grips
+## 箭杆类shafts
+## 箭的周边arrow accesories
+## 箭台rests
+## 配重/减震类dampers and weights
+## 弓弦string and material
